@@ -11,6 +11,6 @@ Pozycje planet, Słońca i Księżyca liczy przeglądarka. Niebo rysuję na canv
 ## Strony dla klientów
 
 * [Bolek Manufaktura Wędlin](https://bolekmanufakturawendlin.pl): sklep z wędlinami wysyłanymi w chłodni, zrobiony na WordPressie i WooCommerce.
-* [Level Up Pniewy](https://leveluppniewy.pl): strona szkoły angielskiego. Cennik, kursy i aktualności zmienia się w panelu, który do niej dorobiłem. Pod spodem są React, Node.js i Prisma.
+* [Level Up Pniewy](https://leveluppniewy.pl): strona szkoły angielskiego w Reakcie. Formularz działa na PHP i zapisuje zgłoszenia w MySQL, a w panelu można zmieniać ich status.
 
 Więcej projektów i kontakt do mnie znajdziesz na [piotrbanach.site](https://piotrbanach.site).
